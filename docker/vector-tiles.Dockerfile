@@ -16,7 +16,7 @@
 # To bump: change BASEMAPS_COMMIT and BASEMAPS_SHA256 together
 # (`curl -sL https://codeload.github.com/protomaps/basemaps/tar.gz/<sha> | sha256sum`),
 # and carry the `+lagebuch.N` suffix over to the new upstream version.
-FROM maven:3.9-eclipse-temurin-26-alpine@sha256:4c85d516dd8c7e50d49a403d604e565e0dbb09a790186fe3245725d313ae7cb9 AS build
+FROM maven:3.10.0-eclipse-temurin-27-alpine@sha256:54fd3b7b7032df11882c13099c99bbd39fccd65256221d5468fc3d04f6b7d949 AS build
 
 # protomaps/basemaps main as of 2026-09-11, tiles version 4.15.2.
 ARG BASEMAPS_COMMIT=42ffaaa4a85a41bfcb23e43cc0f5b492a5eca123
