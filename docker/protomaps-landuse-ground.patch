@@ -1,0 +1,95 @@
+--- a/tiles/src/main/java/com/protomaps/basemap/Basemap.java
++++ b/tiles/src/main/java/com/protomaps/basemap/Basemap.java
+@@ -135,7 +135,7 @@ public class Basemap extends ForwardingProfile {
+ 
+   @Override
+   public String version() {
+-    return "4.15.2+lagebuch.1";
++    return "4.15.2+lagebuch.2";
+   }
+ 
+   @Override
+--- a/tiles/src/main/java/com/protomaps/basemap/layers/Landuse.java
++++ b/tiles/src/main/java/com/protomaps/basemap/layers/Landuse.java
+@@ -175,6 +175,26 @@ public class Landuse implements ForwardingProfile.LayerPostProcessor {
+       with("area:aeroway", "taxiway", "runway"),
+       use("kind", fromTag("area:aeroway"))
+     ),
++    // LageBuch: the paved ground a crew drives onto, which the map otherwise shows as the meadow
++    // or the residential area around it. Parking below or on top of a building is not the ground.
++    rule(
++      with("amenity", "parking"),
++      without("parking", "underground", "multi-storey", "rooftop"),
++      use("kind", "parking")
++    ),
++    rule(
++      with("landuse", "garages"),
++      use("kind", "garages")
++    ),
++    rule(
++      with("aeroway", "helipad"),
++      use("kind", "helipad")
++    ),
++    // LageBuch: a Feuerwehr's own grounds, the yard in front of the Fahrzeughalle.
++    rule(
++      with("amenity", "fire_station"),
++      use("kind", "fire_station")
++    ),
+     rule(
+       with("place", "neighbourhood"),
+       use("kind", "other")
+--- a/tiles/src/test/java/com/protomaps/basemap/layers/LanduseTest.java
++++ b/tiles/src/test/java/com/protomaps/basemap/layers/LanduseTest.java
+@@ -31,6 +31,52 @@ class LanduseTest extends LayerTest {
+     ));
+   }
+ 
++  @Test
++  void testLagebuchPavedGround() {
++    assertFeatures(15,
++      List.of(Map.of("kind", "parking")),
++      processWith("amenity", "parking", "parking", "surface")
++    );
++
++    assertFeatures(15,
++      List.of(Map.of("kind", "parking")),
++      processWith("amenity", "parking")
++    );
++
++    assertFeatures(15,
++      List.of(),
++      processWith("amenity", "parking", "parking", "underground")
++    );
++
++    assertFeatures(15,
++      List.of(),
++      processWith("amenity", "parking", "parking", "multi-storey")
++    );
++
++    assertFeatures(15,
++      List.of(Map.of("kind", "garages")),
++      processWith("landuse", "garages")
++    );
++
++    assertFeatures(15,
++      List.of(Map.of("kind", "helipad")),
++      processWith("aeroway", "helipad")
++    );
++
++    assertFeatures(15,
++      List.of(Map.of("kind", "fire_station")),
++      processWith("amenity", "fire_station")
++    );
++  }
++
++  @Test
++  void testLagebuchParkingOverMeadow() {
++    assertFeatures(15,
++      List.of(Map.of("kind", "parking")),
++      processWith("landuse", "meadow", "amenity", "parking")
++    );
++  }
++
+   @Test
+   void testFromTagAeroway() {
+     assertFeatures(15,

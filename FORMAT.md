@@ -74,7 +74,7 @@ file, so a pack can be checked after it is unpacked.
   "builtAt": "2026-10-27T20:00:00Z",
   "relationId": "62595",
   "bounds": { "west": 10.95268, "south": 48.06073, "east": 11.45318, "north": 48.32370 },
-  "vectorMap": { "minZoom": 0, "maxZoom": 15, "schema": "protomaps-basemap", "schemaVersion": "4.15.2+lagebuch.1" },
+  "vectorMap": { "minZoom": 0, "maxZoom": 15, "schema": "protomaps-basemap", "schemaVersion": "4.15.2+lagebuch.2" },
   "elevation": {
     "crs": "EPSG:25832+7837",
     "minX": 645160.0, "minY": 5325160.0, "maxX": 682540.0, "maxY": 5354575.0,
@@ -114,7 +114,7 @@ any zoom.
   version it has no style for. So a new major version of the schema raises
   `formatVersion`. The version is upstream's with `+lagebuch.N` appended
   (SemVer build metadata), because the profile is patched to add the POI
-  details below. An app compares only the major.
+  details and the ground below. An app compares only the major.
 - **Names:** `name` is OSM's own, and `name:de` is the only translation.
   Upstream writes ~45 more, which a German app never reads.
 - **POI details:** in `pois`, a `kind=social_facility` carries OSM's
@@ -124,6 +124,12 @@ any zoom.
   `group_home;nursing_home` stays one string. A `kind=emergency_access_point` (Rettungspunkt) carries
   OSM's `ref`, the number on the sign. Upstream writes neither. Either is
   absent when OSM has no such tag.
+- **Ground:** in `landuse`, the ground a crew drives onto is a polygon of its
+  own, where upstream shows only the meadow or residential area around it:
+  `kind=parking` (OSM's `amenity=parking`, but not `parking=underground`,
+  `multi-storey` or `rooftop`), `kind=garages`, `kind=helipad`, and
+  `kind=fire_station`, a Feuerwehr's own grounds. Each lies inside the larger
+  area it is part of, so an app draws the larger area first.
 - Zoom `minZoom` to `maxZoom` (0 to 15). Deeper zooms are drawn from the z15
   tile, scaled up as vectors, not as pixels.
 - **Every geometry is cut to the area exactly.** An edge tile has nothing
@@ -384,6 +390,11 @@ Within version 2, `pois` later gained `social_facility` detail and the `ref` of
 Rettungspunkte, and `schemaVersion` the `+lagebuch.1` suffix. Both are additive:
 an app that does not read them draws the map as before, so this did not raise
 `formatVersion`.
+
+Within version 2, `landuse` later gained the ground (`parking`, `garages`,
+`helipad`, `fire_station`), and `schemaVersion` the `+lagebuch.2` suffix. An app
+that has no colour for a kind leaves it out and draws the area around it as
+before, so this did not raise `formatVersion`.
 
 Within version 2, `water.geojson` later gained `couplings:diameters`, `access`,
 `survey:date` and `check_date`. They are additive properties that an app which
