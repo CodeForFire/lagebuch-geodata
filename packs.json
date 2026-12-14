@@ -124,10 +124,10 @@
     {
       "slug": "ll",
       "name": "Landkreis Landsberg am Lech",
-      "version": 6,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ll-v6/ll-v6.zip",
-      "sizeBytes": 99670291,
-      "sha256": "a9064c283af69a290491dfb1572441fc01257a2df85fbfdafaf7004119d47112",
+      "version": 7,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ll-v7/ll-v7.zip",
+      "sizeBytes": 99785271,
+      "sha256": "da10df02af24437cec32c0cc6257ae56eb5c8b283e203078a89468235ddb20a2",
       "bounds": {
         "west": 10.708293,
         "south": 47.8152297,
@@ -137,12 +137,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/ll.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-11-23T22:14:48Z",
+      "builtAt": "2026-12-14T09:50:02Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ll-v6/ll-roads-v6.zip",
-        "sizeBytes": 13853167,
-        "sha256": "36d8212d9fb08a63fd473273e0efef67bc6803887ee620d769e34229b047cbf5"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ll-v7/ll-roads-v7.zip",
+        "sizeBytes": 13863019,
+        "sha256": "8439683c8fef616e87714b3c69b995dabdf153f137a94664e7ac932ac264cc80"
       }
     },
     {
