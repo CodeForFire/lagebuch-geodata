@@ -76,10 +76,10 @@
     {
       "slug": "ffb",
       "name": "Landkreis Fürstenfeldbruck",
-      "version": 7,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ffb-v7/ffb-v7.zip",
-      "sizeBytes": 67299568,
-      "sha256": "993df4231bfa6770858888f59be86a3b5ee20c74c15def5b4822b563a21bc965",
+      "version": 8,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ffb-v8/ffb-v8.zip",
+      "sizeBytes": 67511501,
+      "sha256": "ff7745e82e7ae5726538d448018913238d95015d8ccf87195abea808d41347dc",
       "bounds": {
         "west": 10.9526842,
         "south": 48.0607298,
@@ -89,12 +89,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/ffb.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-11-23T22:21:39Z",
+      "builtAt": "2026-12-14T07:30:17Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ffb-v7/ffb-roads-v7.zip",
-        "sizeBytes": 15727898,
-        "sha256": "cc4e57ce1c9512cf54eb9a138aea9a4d0c8de02d96a341483052260426b77362"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/ffb-v8/ffb-roads-v8.zip",
+        "sizeBytes": 15799377,
+        "sha256": "39b2ebc2e5fa10a93984bad2d2574d68cb71ec077c76c8700caab968ae312137"
       }
     },
     {
