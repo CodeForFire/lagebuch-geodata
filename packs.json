@@ -28,10 +28,10 @@
     {
       "slug": "dah",
       "name": "Landkreis Dachau",
-      "version": 7,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/dah-v7/dah-v7.zip",
-      "sizeBytes": 88064552,
-      "sha256": "da33f56414c0538f972d47f56df47b484def8c2577dc72b6ed3e26d8aa8f119d",
+      "version": 8,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/dah-v8/dah-v8.zip",
+      "sizeBytes": 88087107,
+      "sha256": "15a3c9209dc31f63a0c27a52dbd450f0be0f953744c3311246dce9394cddac75",
       "bounds": {
         "west": 11.0694606,
         "south": 48.174158,
@@ -41,12 +41,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/dah.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-12-14T09:47:42Z",
+      "builtAt": "2027-01-01T11:40:29Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/dah-v7/dah-roads-v7.zip",
-        "sizeBytes": 14874352,
-        "sha256": "523a2be649f098ed704b5bfdeea8639b038a6c9e0c642e38eb48483a3b214e97"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/dah-v8/dah-roads-v8.zip",
+        "sizeBytes": 14925242,
+        "sha256": "92adf679d8667fe9c428eaeb866e62fe8cf5e53eb2c66a1978ebe2225e3f3c60"
       }
     },
     {
