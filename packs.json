@@ -148,10 +148,10 @@
     {
       "slug": "muenchen",
       "name": "Landeshauptstadt München",
-      "version": 6,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/muenchen-v6/muenchen-v6.zip",
-      "sizeBytes": 77150316,
-      "sha256": "24f8929d57c3a1412bd9623aeb27dc0984b70fcd3f0fc526f1d290b703c3cabe",
+      "version": 7,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/muenchen-v7/muenchen-v7.zip",
+      "sizeBytes": 77232234,
+      "sha256": "6a84a59675587b08cbd8d6918267a7a1dcf6fe4d213636195fb0f40df3e4a4f5",
       "bounds": {
         "west": 11.3204562,
         "south": 48.0346446,
@@ -161,12 +161,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/muenchen.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-12-14T09:47:27Z",
+      "builtAt": "2027-01-01T12:28:17Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/muenchen-v6/muenchen-roads-v6.zip",
-        "sizeBytes": 42930962,
-        "sha256": "11aca6294e0e2c667b7459449d8a05d3769a968a66a514f0e830c4dc78e0815d"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/muenchen-v7/muenchen-roads-v7.zip",
+        "sizeBytes": 43416327,
+        "sha256": "1497a809c974e02b06e80d54b3fd3f7a38f3d00e8e34b68482fa5ec32d198e37"
       }
     },
     {
