@@ -172,10 +172,10 @@
     {
       "slug": "sta",
       "name": "Landkreis Starnberg",
-      "version": 7,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/sta-v7/sta-v7.zip",
-      "sizeBytes": 69072672,
-      "sha256": "aecd03b5252d06504187a33211176a09dec85e99ea5e76a7ca46c03ba72f1a4a",
+      "version": 8,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/sta-v8/sta-v8.zip",
+      "sizeBytes": 69082654,
+      "sha256": "5cb7fc2591a3028a4d76a1a285ab3e5c9731df914f0ad222fe18e0a6d14bb021",
       "bounds": {
         "west": 11.0887358,
         "south": 47.7929782,
@@ -185,12 +185,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/sta.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-12-14T09:48:22Z",
+      "builtAt": "2027-01-01T12:37:02Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/sta-v7/sta-roads-v7.zip",
-        "sizeBytes": 10590030,
-        "sha256": "dae086883087d518d8953cd9d949fd558a4ff72910f9ff442fbd505d76fa89c5"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/sta-v8/sta-roads-v8.zip",
+        "sizeBytes": 10598782,
+        "sha256": "0c77cae3426b1642aaef64f231de8f92b743155b9b9cd9b3f99698db132692df"
       }
     }
   ]
