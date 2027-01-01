@@ -4,10 +4,10 @@
     {
       "slug": "aic",
       "name": "Landkreis Aichach-Friedberg",
-      "version": 7,
-      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/aic-v7/aic-v7.zip",
-      "sizeBytes": 114440429,
-      "sha256": "e9715c7e95e64f1b991b6d2bcaea509d334c88c0bea7eda8ff59dfea2e675b7b",
+      "version": 8,
+      "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/aic-v8/aic-v8.zip",
+      "sizeBytes": 114467179,
+      "sha256": "2e9256556b2c372a117b8b8edb34018b18d3a07174185246b70e5010a4985115",
       "bounds": {
         "west": 10.8235042,
         "south": 48.1647818,
@@ -17,12 +17,12 @@
       "boundaryUrl": "https://raw.githubusercontent.com/CodeForFire/lagebuch-geodata/main/boundaries/aic.geojson",
       "minZoom": 0,
       "maxZoom": 15,
-      "builtAt": "2026-12-14T09:48:05Z",
+      "builtAt": "2027-01-01T11:30:34Z",
       "attribution": "Karte, Wasserentnahmestellen, Adressen, Straßennetz: © OpenStreetMap-Mitwirkende (ODbL). Höhen: DGM5 © Bayerische Vermessungsverwaltung (CC BY 4.0).",
       "roads": {
-        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/aic-v7/aic-roads-v7.zip",
-        "sizeBytes": 18810149,
-        "sha256": "17dacaefbf963adb96fdd4f6a0900fb7585d204c3a157a28d68753731853e89a"
+        "downloadUrl": "https://github.com/CodeForFire/lagebuch-geodata/releases/download/aic-v8/aic-roads-v8.zip",
+        "sizeBytes": 18831899,
+        "sha256": "37a3c4a743352ef24d2a4bc3a0de0e855657f6e58b07e4332479ce16928ad4a4"
       }
     },
     {
